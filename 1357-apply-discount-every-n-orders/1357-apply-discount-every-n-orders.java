@@ -1,23 +1,16 @@
 class Cashier {
     int n;
     int discount;
-    int[] prod;
-    int[] prc;
     int customer = 1;
+
+    HashMap<Integer, Integer> map = new HashMap<>();
 
     public Cashier(int n, int discount, int[] products, int[] prices) {
         this.n = n;
         this.discount = discount;
 
-        prod = new int[products.length];
-        prc = new int[prices.length];
-
         for(int i = 0; i < products.length; i++){
-            prod[i] = products[i];
-        }
-
-        for(int i = 0; i < prices.length; i++){
-            prc[i] = prices[i];
+            map.put(products[i], prices[i]);
         }
     }
 
@@ -25,17 +18,11 @@ class Cashier {
         double total = 0.0;
 
         for(int i = 0; i < product.length; i++){
-            for(int j = 0; j < prod.length; j++){
-                if(product[i] == prod[j]){
-                    total += prc[j] * amount[i];
-                    break;
-                }
-            }
+            total += map.get(product[i]) * amount[i];
         }
 
         if(customer % n == 0){
-            double discountAmount = total * discount / 100.0;
-            total = total - discountAmount;
+            total = total - (total * discount / 100.0);
         }
 
         customer++;
