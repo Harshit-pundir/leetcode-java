@@ -368,6 +368,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [0988-smallest-string-starting-from-leaf](https://github.com/Harshit-pundir/leetcode-java/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Harshit-pundir/leetcode-java/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Harshit-pundir/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshit-pundir/leetcode-java/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/Harshit-pundir/leetcode-java/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Harshit-pundir/leetcode-java/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Harshit-pundir/leetcode-java/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
@@ -418,6 +419,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [1096-brace-expansion-ii](https://github.com/Harshit-pundir/leetcode-java/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Harshit-pundir/leetcode-java/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Harshit-pundir/leetcode-java/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshit-pundir/leetcode-java/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/Harshit-pundir/leetcode-java/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Harshit-pundir/leetcode-java/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/Harshit-pundir/leetcode-java/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
@@ -512,6 +514,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [0743-network-delay-time](https://github.com/Harshit-pundir/leetcode-java/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Harshit-pundir/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Harshit-pundir/leetcode-java/tree/main/0841-keys-and-rooms/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshit-pundir/leetcode-java/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Harshit-pundir/leetcode-java/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Harshit-pundir/leetcode-java/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Harshit-pundir/leetcode-java/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
@@ -1765,11 +1768,13 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Harshit-pundir/leetcode-java/tree/main/0207-course-schedule/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshit-pundir/leetcode-java/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Harshit-pundir/leetcode-java/tree/main/0207-course-schedule/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Harshit-pundir/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshit-pundir/leetcode-java/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Harshit-pundir/leetcode-java/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
