@@ -799,6 +799,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Harshit-pundir/leetcode-java/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Harshit-pundir/leetcode-java/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshit-pundir/leetcode-java/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1070,6 +1071,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3499-maximize-active-section-with-trade-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Harshit-pundir/leetcode-java/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshit-pundir/leetcode-java/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Harshit-pundir/leetcode-java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Harshit-pundir/leetcode-java/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Harshit-pundir/leetcode-java/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -1252,6 +1254,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3242-design-neighbor-sum-service](https://github.com/Harshit-pundir/leetcode-java/tree/main/3242-design-neighbor-sum-service/) | Easy |
 | [3360-stone-removal-game](https://github.com/Harshit-pundir/leetcode-java/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshit-pundir/leetcode-java/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
