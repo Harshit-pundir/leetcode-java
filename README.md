@@ -379,6 +379,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Harshit-pundir/leetcode-java/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Harshit-pundir/leetcode-java/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Harshit-pundir/leetcode-java/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Harshit-pundir/leetcode-java/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/Harshit-pundir/leetcode-java/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -430,6 +431,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [1765-map-of-highest-peak](https://github.com/Harshit-pundir/leetcode-java/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Harshit-pundir/leetcode-java/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Harshit-pundir/leetcode-java/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/Harshit-pundir/leetcode-java/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Harshit-pundir/leetcode-java/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
@@ -523,6 +525,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [1971-find-if-path-exists-in-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/Harshit-pundir/leetcode-java/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Harshit-pundir/leetcode-java/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Harshit-pundir/leetcode-java/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/Harshit-pundir/leetcode-java/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Harshit-pundir/leetcode-java/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
@@ -1781,6 +1784,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Harshit-pundir/leetcode-java/tree/main/0207-course-schedule/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshit-pundir/leetcode-java/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1788,6 +1792,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [0797-all-paths-from-source-to-target](https://github.com/Harshit-pundir/leetcode-java/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshit-pundir/leetcode-java/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Harshit-pundir/leetcode-java/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/Harshit-pundir/leetcode-java/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
