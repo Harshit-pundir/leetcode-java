@@ -9,12 +9,14 @@ class Solution {
             char ch = sb.charAt(i);
             if(ch == '.' || ch == 'C') continue;
             if(i == 0){
+                if(sb.charAt(i+1) == 'C') continue;
                 if(sb.charAt(i+1) == 'H') return -1;
                 else if(sb.charAt(i+1) == '.'){
                     sb.setCharAt(i+1,'C');
                     count++;
                 }
             }else if(i == n-1){
+                if(sb.charAt(i-1) == 'C') continue;
                 if(sb.charAt(i-1) == 'H') return -1;
                 else if(sb.charAt(i-1) == '.'){
                     sb.setCharAt(i-1,'C');
