@@ -257,6 +257,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2215-find-the-difference-of-two-arrays](https://github.com/Harshit-pundir/leetcode-java/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2239-find-closest-number-to-zero](https://github.com/Harshit-pundir/leetcode-java/tree/main/2239-find-closest-number-to-zero/) | Easy |
+| [2256-minimum-average-difference](https://github.com/Harshit-pundir/leetcode-java/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Harshit-pundir/leetcode-java/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2293-min-max-game](https://github.com/Harshit-pundir/leetcode-java/tree/main/2293-min-max-game/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshit-pundir/leetcode-java/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
@@ -1711,6 +1712,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Harshit-pundir/leetcode-java/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2055-plates-between-candles](https://github.com/Harshit-pundir/leetcode-java/tree/main/2055-plates-between-candles/) | Medium |
 | [2121-intervals-between-identical-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/2121-intervals-between-identical-elements/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Harshit-pundir/leetcode-java/tree/main/2256-minimum-average-difference/) | Medium |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Harshit-pundir/leetcode-java/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
 | [2615-sum-of-distances](https://github.com/Harshit-pundir/leetcode-java/tree/main/2615-sum-of-distances/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshit-pundir/leetcode-java/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
