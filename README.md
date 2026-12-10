@@ -269,6 +269,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2404-most-frequent-even-element](https://github.com/Harshit-pundir/leetcode-java/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Harshit-pundir/leetcode-java/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/Harshit-pundir/leetcode-java/tree/main/2542-maximum-subsequence-score/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Harshit-pundir/leetcode-java/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2615-sum-of-distances](https://github.com/Harshit-pundir/leetcode-java/tree/main/2615-sum-of-distances/) | Medium |
@@ -592,6 +593,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2223-sum-of-scores-of-built-strings](https://github.com/Harshit-pundir/leetcode-java/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshit-pundir/leetcode-java/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Harshit-pundir/leetcode-java/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Harshit-pundir/leetcode-java/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Harshit-pundir/leetcode-java/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/Harshit-pundir/leetcode-java/tree/main/3934-smallest-unique-subarray/) | Hard |
@@ -944,6 +946,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshit-pundir/leetcode-java/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Harshit-pundir/leetcode-java/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/Harshit-pundir/leetcode-java/tree/main/2542-maximum-subsequence-score/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Harshit-pundir/leetcode-java/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2785-sort-vowels-in-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/2785-sort-vowels-in-a-string/) | Medium |
@@ -1124,6 +1127,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2333-minimum-sum-of-squared-difference](https://github.com/Harshit-pundir/leetcode-java/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Harshit-pundir/leetcode-java/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2542-maximum-subsequence-score](https://github.com/Harshit-pundir/leetcode-java/tree/main/2542-maximum-subsequence-score/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Harshit-pundir/leetcode-java/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2938-separate-black-and-white-balls](https://github.com/Harshit-pundir/leetcode-java/tree/main/2938-separate-black-and-white-balls/) | Medium |
@@ -1345,6 +1349,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2352-equal-row-and-column-pairs](https://github.com/Harshit-pundir/leetcode-java/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/Harshit-pundir/leetcode-java/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/Harshit-pundir/leetcode-java/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2615-sum-of-distances](https://github.com/Harshit-pundir/leetcode-java/tree/main/2615-sum-of-distances/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Harshit-pundir/leetcode-java/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2815-max-pair-sum-in-an-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2815-max-pair-sum-in-an-array/) | Easy |
