@@ -759,6 +759,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Harshit-pundir/leetcode-java/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Harshit-pundir/leetcode-java/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshit-pundir/leetcode-java/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Harshit-pundir/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1095,6 +1096,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshit-pundir/leetcode-java/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Harshit-pundir/leetcode-java/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/Harshit-pundir/leetcode-java/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
