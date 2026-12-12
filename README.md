@@ -317,6 +317,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3718-smallest-missing-multiple-of-k](https://github.com/Harshit-pundir/leetcode-java/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Harshit-pundir/leetcode-java/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshit-pundir/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Harshit-pundir/leetcode-java/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Harshit-pundir/leetcode-java/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -688,6 +689,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Harshit-pundir/leetcode-java/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Harshit-pundir/leetcode-java/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Harshit-pundir/leetcode-java/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshit-pundir/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Harshit-pundir/leetcode-java/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Harshit-pundir/leetcode-java/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3870-count-commas-in-range](https://github.com/Harshit-pundir/leetcode-java/tree/main/3870-count-commas-in-range/) | Easy |
@@ -964,6 +966,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Harshit-pundir/leetcode-java/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Harshit-pundir/leetcode-java/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshit-pundir/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Harshit-pundir/leetcode-java/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Harshit-pundir/leetcode-java/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## String
@@ -1144,6 +1147,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Harshit-pundir/leetcode-java/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Harshit-pundir/leetcode-java/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Harshit-pundir/leetcode-java/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshit-pundir/leetcode-java/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Harshit-pundir/leetcode-java/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Harshit-pundir/leetcode-java/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
