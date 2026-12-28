@@ -341,6 +341,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Harshit-pundir/leetcode-java/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Harshit-pundir/leetcode-java/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harshit-pundir/leetcode-java/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3988-create-grid-with-exactly-k-paths-i/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -1789,6 +1790,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Harshit-pundir/leetcode-java/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Harshit-pundir/leetcode-java/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harshit-pundir/leetcode-java/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
