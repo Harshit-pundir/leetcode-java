@@ -248,6 +248,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Harshit-pundir/leetcode-java/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2055-plates-between-candles](https://github.com/Harshit-pundir/leetcode-java/tree/main/2055-plates-between-candles/) | Medium |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Harshit-pundir/leetcode-java/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Harshit-pundir/leetcode-java/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -1092,6 +1093,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2055-plates-between-candles](https://github.com/Harshit-pundir/leetcode-java/tree/main/2055-plates-between-candles/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Harshit-pundir/leetcode-java/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2063-vowels-of-all-substrings](https://github.com/Harshit-pundir/leetcode-java/tree/main/2063-vowels-of-all-substrings/) | Medium |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Harshit-pundir/leetcode-java/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harshit-pundir/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Harshit-pundir/leetcode-java/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Harshit-pundir/leetcode-java/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
@@ -1395,6 +1397,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [1679-max-number-of-k-sum-pairs](https://github.com/Harshit-pundir/leetcode-java/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Harshit-pundir/leetcode-java/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/Harshit-pundir/leetcode-java/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2121-intervals-between-identical-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Harshit-pundir/leetcode-java/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
@@ -1632,6 +1635,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2029-stone-game-ix](https://github.com/Harshit-pundir/leetcode-java/tree/main/2029-stone-game-ix/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Harshit-pundir/leetcode-java/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Harshit-pundir/leetcode-java/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/Harshit-pundir/leetcode-java/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/Harshit-pundir/leetcode-java/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Harshit-pundir/leetcode-java/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
