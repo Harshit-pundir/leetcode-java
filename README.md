@@ -910,6 +910,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [0234-palindrome-linked-list](https://github.com/Harshit-pundir/leetcode-java/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/Harshit-pundir/leetcode-java/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0382-linked-list-random-node](https://github.com/Harshit-pundir/leetcode-java/tree/main/0382-linked-list-random-node/) | Medium |
+| [0460-lfu-cache](https://github.com/Harshit-pundir/leetcode-java/tree/main/0460-lfu-cache/) | Hard |
 | [0876-middle-of-the-linked-list](https://github.com/Harshit-pundir/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Harshit-pundir/leetcode-java/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Harshit-pundir/leetcode-java/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
@@ -1376,6 +1377,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [0433-minimum-genetic-mutation](https://github.com/Harshit-pundir/leetcode-java/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Harshit-pundir/leetcode-java/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0454-4sum-ii](https://github.com/Harshit-pundir/leetcode-java/tree/main/0454-4sum-ii/) | Medium |
+| [0460-lfu-cache](https://github.com/Harshit-pundir/leetcode-java/tree/main/0460-lfu-cache/) | Hard |
 | [0496-next-greater-element-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Harshit-pundir/leetcode-java/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Harshit-pundir/leetcode-java/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
@@ -1590,6 +1592,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [0303-range-sum-query-immutable](https://github.com/Harshit-pundir/leetcode-java/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/Harshit-pundir/leetcode-java/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Harshit-pundir/leetcode-java/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0460-lfu-cache](https://github.com/Harshit-pundir/leetcode-java/tree/main/0460-lfu-cache/) | Hard |
 | [0901-online-stock-span](https://github.com/Harshit-pundir/leetcode-java/tree/main/0901-online-stock-span/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/Harshit-pundir/leetcode-java/tree/main/0933-number-of-recent-calls/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/Harshit-pundir/leetcode-java/tree/main/0981-time-based-key-value-store/) | Medium |
@@ -2151,4 +2154,5 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Harshit-pundir/leetcode-java/tree/main/0146-lru-cache/) | Medium |
+| [0460-lfu-cache](https://github.com/Harshit-pundir/leetcode-java/tree/main/0460-lfu-cache/) | Hard |
 <!---LeetCode Topics End-->
