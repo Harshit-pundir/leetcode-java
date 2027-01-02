@@ -40,6 +40,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | ------- | ------- |
 | [1291-sequential-digits](https://github.com/Harshit-pundir/leetcode-java/tree/main/1291-sequential-digits/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/Harshit-pundir/leetcode-java/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Harshit-pundir/leetcode-java/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Harshit-pundir/leetcode-java/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Harshit-pundir/leetcode-java/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Harshit-pundir/leetcode-java/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -1106,6 +1107,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Harshit-pundir/leetcode-java/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Harshit-pundir/leetcode-java/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Harshit-pundir/leetcode-java/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/Harshit-pundir/leetcode-java/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/Harshit-pundir/leetcode-java/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -1176,6 +1178,7 @@ This repository is automatically updated using **LeetHub 3.0** whenever I solve 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harshit-pundir/leetcode-java/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Harshit-pundir/leetcode-java/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Harshit-pundir/leetcode-java/tree/main/2195-append-k-integers-with-minimal-sum/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Harshit-pundir/leetcode-java/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Harshit-pundir/leetcode-java/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Harshit-pundir/leetcode-java/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2542-maximum-subsequence-score](https://github.com/Harshit-pundir/leetcode-java/tree/main/2542-maximum-subsequence-score/) | Medium |
