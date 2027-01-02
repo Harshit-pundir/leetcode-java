@@ -1,25 +1,28 @@
 class Solution {
     public boolean checkValidString(String s) {
-        int n=s.length();
-        int min=0;
-        int max=0;
-        for(int i=0;i<n;i++){
-            if(s.charAt(i)=='('){
-                min=min+1;
-                max=max+1;
+        Stack<Integer> open = new Stack<>();
+        Stack<Integer> star = new Stack<>();
+
+        for(int i = 0; i < s.length(); i++){
+            char ch = s.charAt(i);
+
+            if(ch == '('){
+                open.push(i);
+            }else if(ch == '*'){
+                star.push(i);
+            }else{
+                if(!open.isEmpty()){
+                    open.pop();
+                }else if(!star.isEmpty()){
+                    star.pop();
+                }else return false;
             }
-            else if(s.charAt(i)==')'){
-                min=min-1;
-                max=max-1;
-            }
-            else{
-                min--;
-                max++;
-            }
-            if(min<0) min=0;
-            if(max<0) return false;
         }
 
-        return (min==0);
+        while(!open.isEmpty() && !star.isEmpty()){
+            if(open.pop() > star.pop()) return false;
+        }
+
+        return open.isEmpty();
     }
 }
